@@ -20,7 +20,8 @@ var sites = [
 'https://seanfreeney.neocities.org/',
 'https://martiansubculture.neocities.org/',
 'https://less-air.github.io/orkid/',
-'https://hazelgardner.neocities.org/'
+'https://hazelgardner.neocities.org/',
+'https://baliboc.com/'
 ];
 
 /*
