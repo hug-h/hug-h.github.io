@@ -11,7 +11,7 @@ var sites = [
 'https://lmfao061.com/',
 'https://ferrertyr.neocities.org/',
 'https://paddydelany.com/5/',
-'https://doireann.neocities.org/',
+//'https://doireann.neocities.org/',
 'https://johnnymcmahon.neocities.org/',
 'https://arwenduggan.neocities.org/',
 'https://mobys.neocities.org/',
